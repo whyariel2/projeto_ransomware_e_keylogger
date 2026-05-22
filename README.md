@@ -37,8 +37,6 @@ projeto_ransomware_e_keylogger/
 │   └── decrypt.py
 │
 ├── keylogger/
-│   ├── logs/
-│   │
 │   └── keylogger.py
 │
 └── README.md

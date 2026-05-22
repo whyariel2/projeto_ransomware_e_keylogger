@@ -19,7 +19,13 @@ IGNORE = {
 def get_log_folder():
     global lf
     cd = os.getcwd()
-    lf = os.path.join(cd, 'keylogger/logs/log.txt')
+    sd = 'keylogger/logs'
+    try:
+        os.mkdir(sd)
+    except Exception:
+        pass
+        
+    lf = os.path.join(cd, f'{sd}/log.txt')
 
 def handle_backspace(file):
     file.seek(0, 2)
